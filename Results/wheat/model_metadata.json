@@ -1,0 +1,32 @@
+{
+  "model_status": "accepted development model v1; not independently operationally validated",
+  "yield_features": [
+    "wfp_rainfall_npix_weighted_mm_oct_mar",
+    "era5_t2m_area_mean_degC_oct_mar",
+    "era5_swvl1_area_mean_m3_m3_oct_mar",
+    "era5_swvl2_area_mean_m3_m3_oct_mar",
+    "era5_swvl3_area_mean_m3_m3_oct_mar",
+    "wvhi_mean14",
+    "log_yield_lag1"
+  ],
+  "area_features": [
+    "wfp_rainfall_npix_weighted_mm_oct_mar",
+    "era5_t2m_area_mean_degC_oct_mar",
+    "era5_swvl1_area_mean_m3_m3_oct_mar",
+    "era5_swvl2_area_mean_m3_m3_oct_mar",
+    "era5_swvl3_area_mean_m3_m3_oct_mar",
+    "wvhi_mean14",
+    "log_area_lag1",
+    "log_area_lag2"
+  ],
+  "training_years": [
+    2012,
+    2024
+  ],
+  "training_n_each_stage": 13,
+  "ridge_alpha": 0.1,
+  "target_source": "FAOSTAT-only supplied training table",
+  "features_cutoff": "weather through March 31; GIEWS wVHI through April 20",
+  "target_year_observed_harvested_area_used": false,
+  "outcome_sources_mixed": false
+}

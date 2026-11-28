@@ -1,0 +1,2 @@
+crop,years,n,within_20_count,within_20_rate_pct,WAPE_pct,MAPE_pct,signed_bias_pct,evaluation_note
+Wheat,2017–2024,8,7,87.5,11.598092839017182,11.376177472498041,-2.176504025101452,Development window; not independent operational validation
