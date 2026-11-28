@@ -1,0 +1,22 @@
+{
+  "model_id": "asi_apr1_apr2_log_ridge",
+  "model_label": "ASI April 1–10 and April 11–20 (log-target Ridge)",
+  "alpha": 0.1,
+  "outcome_source": "Supplied Syrian national FAOSTAT barley production series only",
+  "outcome_years": "1982-2024",
+  "features": [
+    "asi_apr1_mean14",
+    "asi_apr2_mean14"
+  ],
+  "feature_years": "1984-2024",
+  "asi_definition": "GIEWS Crop Area ASI; simple mean across 14 ADM1 units for each April dekad",
+  "asi_barley_specific": false,
+  "asi_area_weighted_by_barley_area": false,
+  "target_year_harvested_area_used": false,
+  "future_indicator_years_excluded": true,
+  "no_imputation_or_target_repair": true,
+  "files_sha256": {
+    "faostat_barley_production.csv": "ca1d4bd8cb229b0545b346786580c83fb49b55fd0e3dc17dcc1121b9876456b0",
+    "giews_asi_syria_1984_2024.csv": "63938f2a5f841d0cbfa7faf220a6ca7016d31fceed5c873388d914d2efffae1f"
+  }
+}
