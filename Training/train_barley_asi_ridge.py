@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""Reproducible Syrian barley walk-forward evaluation for the selected ASI + Ridge model.
 
-This version isolates the ASI April 1–10 + April 11–20 log-Ridge model from
-barley_method_v2. It uses only the supplied national FAOSTAT outcome series
-and Syrian GIEWS ASI predictors. It never uses target-year harvested area,
-future outcomes, imputation, target deletion, or clipping.
-"""
 from __future__ import annotations
 
 import argparse
