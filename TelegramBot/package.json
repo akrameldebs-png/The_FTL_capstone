@@ -1,0 +1,17 @@
+{
+  "name": "syria-harvest-report-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram harvest reporting pilot for wheat and barley in Syria",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
