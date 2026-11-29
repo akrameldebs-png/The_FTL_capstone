@@ -7,7 +7,7 @@
     {
       "binding": "DB",
       "database_name": "syria-harvest-reports",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "785f60b3-98ef-4c5c-8bdc-b8fda18acabc",
       "migrations_dir": "migrations"
     }
   ]
