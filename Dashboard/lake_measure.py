@@ -51,7 +51,7 @@ def get_mask_geometries() -> tuple[dict[str, Any], dict[str, Any]]:
     outline = by_role.get("reference_outline")
     analysis = by_role.get("analysis_buffer")
     if not outline or not analysis:
-        raise RuntimeError("تحقق من ملف حدّ التحليل المكاني لبحيرة الفرات")
+        raise RuntimeError("find alfourat lake")
     return outline, analysis
 
 
@@ -154,7 +154,7 @@ def reflectance_offsets(item: dict[str, Any]) -> dict[str, float]:
     """Read each granule's actual BOA offsets; older baselines have none."""
     href = item.get("assets", {}).get("product_metadata", {}).get("href")
     if not href:
-        raise RuntimeError("لا تتوفر بيانات الإزاحة الإشعاعية للمشهد")
+        raise RuntimeError("no info")
     response = requests.get(href, timeout=30)
     response.raise_for_status()
     root = ET.fromstring(response.content)
@@ -164,7 +164,7 @@ def reflectance_offsets(item: dict[str, Any]) -> dict[str, float]:
             offsets[element.attrib.get("band_id")] = float(element.text or "0")
     baseline = float(item.get("properties", {}).get("s2:processing_baseline", "0"))
     if baseline >= 4.0 and not {"1", "2", "3", "11"}.issubset(offsets):
-        raise RuntimeError("بيانات إزاحة Sentinel-2 غير مكتملة؛ لا يمكن المقارنة بأمان")
+        raise RuntimeError(" Error with Sentinel-2")
     return {
         "blue": offsets.get("1", 0.0),
         "green": offsets.get("2", 0.0),
@@ -176,7 +176,7 @@ def reflectance_offsets(item: dict[str, Any]) -> dict[str, float]:
 def reproject_asset(item: dict[str, Any], asset_key: str, shape: tuple[int, int], transform, dtype, resampling) -> np.ndarray:
     asset = item.get("assets", {}).get(asset_key)
     if not asset or not asset.get("href"):
-        raise RuntimeError(f"الحزمة لا تحتوي على النطاق {asset_key}")
+        raise RuntimeError(f"cant find {asset_key}")
     href = asset["href"]
     destination = np.zeros(shape, dtype=dtype)
     with rasterio.Env(GDAL_HTTP_MAX_RETRY="2", GDAL_HTTP_RETRY_DELAY="1", GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR", VSI_CACHE="TRUE"):
@@ -240,7 +240,7 @@ def read_scene(scene: dict[str, Any], outline: dict[str, Any], analysis: dict[st
     for tile in ("37SDV", "37SDA"):
         item = scene["items"].get(tile)
         if item is None:
-            raise RuntimeError(f"مشهد Sentinel-2 لا يغطي البلاطة {tile}")
+            raise RuntimeError(f" Sentinel-2  {tile}")
         offsets = reflectance_offsets(item)
         for name, asset_key in asset_keys.items():
             source = reproject_asset(item, asset_key, shape, transform, bands[name].dtype, resamplers[name])
@@ -287,11 +287,11 @@ def read_scene(scene: dict[str, Any], outline: dict[str, Any], analysis: dict[st
         upper_value = round(upper, 2)
 
     if clear_pct >= 90 and uncertainty_pct <= 25:
-        quality = "جيدة نسبياً"
+        quality = "good"
     elif clear_pct >= 75 and uncertainty_pct <= 60:
-        quality = "متوسطة"
+        quality = "somewhat good"
     else:
-        quality = "منخفضة؛ راجع السحب وقناع الماء"
+        quality = "low"
 
     # Display an actual natural-colour Sentinel-2 composite (B04/B03/B02),
     # rather than a grayscale single-band rendering. Cyan marks pixels counted
