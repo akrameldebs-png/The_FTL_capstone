@@ -1,0 +1,136 @@
+/* Selected season-insight UI: four-stage timeline, five analogs, and exploratory rainfall–Euphrates Lake analysis. */
+.experimental-section{padding-top:58px;background:linear-gradient(180deg,#F1EFE6 0%,var(--paper) 92%);border-block:1px solid var(--line)}
+.experimental-heading{align-items:flex-start}
+.experimental-status{min-height:20px;margin:-5px 0 13px;color:var(--muted-2);font-size:9px}
+.experimental-panel{margin-top:13px;padding:20px 21px 16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+.experimental-panel-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:13px}
+.experimental-kicker{display:block;color:#8A7544;font-size:9px;font-weight:700;letter-spacing:.25px}
+.experimental-panel-head h3{margin:3px 0;color:var(--forest);font-size:18px;line-height:1.4}
+.experimental-panel-head p,.analog-list-head p{max-width:820px;margin:0;color:var(--muted-2);font-size:9px;line-height:1.7}
+.season-timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;align-items:stretch}
+.experimental-stage-card{position:relative;min-width:0;padding:13px 12px 12px;border:1px solid var(--line);border-top:3px solid #B8C3B2;border-radius:12px;background:var(--surface-soft)}
+.experimental-stage-head{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;min-height:52px}
+.experimental-stage-number{display:grid;place-items:center;width:27px;height:27px;border-radius:8px;background:#E7E9DF;color:var(--forest);font-size:10px;font-weight:700}
+.experimental-stage-name{margin:0;color:var(--forest);font-size:12px;line-height:1.45}
+.experimental-stage-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.experimental-stage-status,.experimental-stage-dates{color:var(--muted-2);font-size:8px}
+.experimental-stage-status{padding:2px 6px;border-radius:999px;background:rgba(255,255,255,.72)}
+.experimental-metric-block{margin-top:9px;padding-top:8px;border-top:1px solid var(--line)}
+.experimental-block-label{display:flex;align-items:center;justify-content:space-between;gap:5px;color:var(--muted);font-size:8px;font-weight:700}
+.experimental-block-label small{color:var(--muted-2);font-size:7px;font-weight:400;text-align:end}
+.experimental-measure-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:6px}
+.experimental-measure{display:grid;gap:2px;min-width:0;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.experimental-measure-label{color:var(--muted-2);font-size:7px;line-height:1.4}
+.experimental-measure-value{color:var(--forest);font-size:13px;font-weight:700;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.experimental-measure-note{color:var(--muted-2);font-size:7px;line-height:1.5}
+.experimental-empty{padding:7px 8px;border:1px dashed var(--line);border-radius:8px;color:var(--muted-2);font-size:8px;line-height:1.6}
+.experimental-forecast-block{margin-top:8px;padding:8px 9px;border:1px solid #D9C994;border-radius:9px;background:#F9F4E5}
+.experimental-forecast-block .experimental-block-label{color:#806526}
+.experimental-caveat{margin-top:12px;padding:10px 12px;border-inline-start:3px solid var(--wheat);border-radius:8px;background:#F5F2E8;color:var(--muted);font-size:8px;line-height:1.75}
+.experimental-crop-switch{display:flex;gap:4px;flex:none;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface-soft)}
+.experimental-crop-switch button{min-width:64px;padding:6px 10px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:8px}
+.experimental-crop-switch button[aria-pressed="true"]{background:var(--forest);color:#fff;font-weight:700}
+.analog-current-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.analog-current-card{min-width:0;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-soft)}
+.analog-current-label{display:block;color:var(--muted);font-size:8px}
+.analog-current-value{display:block;margin-top:3px;color:var(--forest);font-size:19px;font-weight:700;line-height:1.3;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.analog-current-note{display:block;margin-top:3px;color:var(--muted-2);font-size:7px;line-height:1.55}
+.analog-list-head{display:flex;justify-content:space-between;gap:10px;margin:14px 0 8px}
+.analog-list-head h4{margin:0 0 3px;color:var(--forest);font-size:12px}
+.analog-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.analog-card{min-width:0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.analog-card-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+.analog-card-head strong{color:var(--forest);font-size:16px}
+.analog-card-head span{color:var(--muted-2);font-size:7px;text-align:end}
+.analog-card-metrics{display:grid;gap:5px;margin-top:7px}
+.analog-card-metric{display:flex;align-items:baseline;justify-content:space-between;gap:5px;color:var(--muted);font-size:7px}
+.analog-card-metric b{color:var(--ink);font-size:8px;font-weight:600;text-align:end;direction:ltr}
+.analog-outcome{margin-top:8px;padding-top:7px;border-top:1px solid var(--line)}
+.analog-outcome small{display:block;color:var(--muted-2);font-size:7px}
+.analog-outcome strong{display:block;color:var(--forest);font-size:11px;font-variant-numeric:tabular-nums}
+.experimental-sources{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.experimental-sources a{padding:6px 9px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:#466F60;font-size:8px;text-decoration:underline;text-underline-offset:2px}
+.food-water-badge{flex:none;padding:5px 9px;border:1px solid #D9C994;border-radius:999px;background:#FAF5E7;color:#806526;font-size:8px;font-weight:700;white-space:nowrap}
+.food-water-status{margin:0 0 9px;color:var(--forest);font-size:10px;font-weight:700;line-height:1.6}
+.food-water-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.food-water-metric{min-width:0;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface-soft)}
+.food-water-metric span{display:block;color:var(--muted-2);font-size:8px;line-height:1.5}
+.food-water-metric strong{display:block;margin-top:3px;color:var(--forest);font-size:16px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.food-water-metric small{display:block;margin-top:3px;color:var(--muted-2);font-size:7px;line-height:1.5}
+.food-water-chart{margin-top:11px;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.food-water-chart svg{display:block;width:100%;height:auto;overflow:visible}
+.food-water-chart .fw-grid{stroke:var(--line);stroke-width:1}
+.food-water-chart .fw-axis{stroke:#748276;stroke-width:1.2}
+.food-water-chart .fw-label{fill:var(--muted-2);font:11px sans-serif}
+.food-water-chart .fw-axis-title{fill:var(--muted);font:12px sans-serif;font-weight:600}
+.food-water-chart .fw-point{fill:#9B5B49;stroke:#fff;stroke-width:1.4}
+.food-water-empty{padding:12px;border:1px dashed var(--line);border-radius:8px;color:var(--muted-2);font-size:9px;line-height:1.6}
+
+@media(max-width:1100px){.season-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.analog-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.experimental-section{padding-top:40px}.experimental-panel{padding:15px 12px 12px}.experimental-panel-head{align-items:flex-start;flex-direction:column;gap:8px}.experimental-panel-head h3{font-size:16px}.experimental-panel-head p{font-size:8px}.season-timeline{grid-template-columns:1fr}.experimental-stage-card{padding:12px}.experimental-stage-head{min-height:0}.experimental-measure-value{font-size:15px}.analog-current-grid{grid-template-columns:1fr}.analog-current-value{font-size:18px}.analog-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.experimental-caveat{font-size:8px}.food-water-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.food-water-chart{padding:4px}.food-water-chart .fw-label{font-size:10px}.food-water-chart .fw-axis-title{font-size:10px}}
+@media(max-width:390px){.analog-cards{grid-template-columns:1fr}.experimental-crop-switch{width:100%}.experimental-crop-switch button{flex:1}}
+
+
+.summary-action{grid-column:1/-1;width:auto;justify-self:center;min-height:34px;margin-top:4px;padding:6px 10px;font-size:9px;white-space:nowrap}
+.intro-meta .print-summary-help{grid-column:1/-1;justify-self:start;max-width:100%;color:var(--muted-2);font-size:8px;line-height:1.45;text-align:start}
+.classification-result-note{margin:9px 0 0;padding:9px 11px;border-inline-start:3px solid var(--wheat);border-radius:7px;background:#f5f2e8;color:var(--muted);font-size:9px;line-height:1.7}
+.print-summary-table{width:100%;border-collapse:collapse;font-size:8px}
+.print-summary-table th,.print-summary-table td{padding:5px 6px;border:1px solid var(--line);text-align:start;vertical-align:top}
+.print-summary-table th{background:#eeece3;color:var(--forest);font-weight:700}
+.print-summary{display:none}
+@media print{
+  @page{size:A4;margin:14mm}
+  html,body{background:#fff!important;color:#202720!important}
+  body>header,body>main,body>footer{display:none!important}
+  #printSummarySheet,.print-summary{display:block!important;visibility:visible!important;position:static!important;width:100%!important;margin:0!important;padding:0!important;border:0!important;background:#fff!important;color:#202720!important;font-family:"IBM Plex Sans Arabic",Arial,sans-serif!important;font-size:10pt!important;line-height:1.55!important}
+  #printSummarySheet *{visibility:visible!important;box-shadow:none!important}
+  .print-summary-header{padding-bottom:8mm;border-bottom:2px solid #496955}
+  .print-summary-kicker{margin:0;color:#667a6b;font-size:9pt;font-weight:700}
+  .print-summary-header h1{margin:3mm 0 1mm;color:#173D35;font-size:23pt;line-height:1.3}
+  .print-summary-generated{margin:0;color:#66706a;font-size:8pt}
+  .print-summary-section{margin-top:6mm;break-inside:auto}
+  .print-summary-section h2{margin:0 0 2.5mm;padding-bottom:1.5mm;border-bottom:1px solid #d9d7cd;color:#173D35;font-size:14pt;break-after:avoid}
+  .print-summary-subhead{margin:3mm 0 1mm;color:#466F60;font-size:10pt;break-after:avoid}
+  .print-summary-section p{margin:1.5mm 0;font-size:9pt;line-height:1.55}
+  .print-summary-caveat,.print-summary-small,.print-summary-footer-note{color:#5b655e;font-size:8pt!important}
+  .print-summary-table{margin:2mm 0 3mm;font-size:8pt;break-inside:avoid}
+  .print-summary-table th,.print-summary-table td{padding:1.5mm 2mm;border-color:#d9d7cd}
+  .print-summary-table th{background:#eeece3!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .print-summary-chart{margin-top:3mm;break-inside:avoid}
+  .print-summary-chart svg{display:block;width:100%;height:auto;max-height:95mm}
+  .print-summary-sources{display:flex;flex-wrap:wrap;gap:3mm 8mm;padding-inline-start:5mm;font-size:8pt}
+  .print-summary-sources a{color:#315d4e;text-decoration:underline}
+  .print-summary-footer-note{margin-top:5mm;padding-top:2mm;border-top:1px solid #d9d7cd}
+  .experimental-stage-card{break-inside:avoid}
+}
+
+@media(max-width:390px){.intro-meta{grid-template-columns:auto minmax(0,1fr);max-width:100%}.intro-meta>span:not(.status-mark),.intro-meta small{min-width:0;max-width:100%;overflow-wrap:anywhere}}
+
+/* Keep the English PDF action inside its intro card on narrow screens. */
+@media (max-width: 760px) {
+  html[lang="en"] .climate-section .overview-intro {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  html[lang="en"] .climate-section .intro-copy {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  html[lang="en"] .climate-section .intro-meta {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  html[lang="en"] .climate-section .intro-meta .summary-action {
+    width: fit-content;
+    max-width: 100%;
+    min-width: 0;
+    justify-self: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,996 @@
+{
+  "source": {
+    "name": "NASA/NOAA VIIRS Global Water Reservoir Product monthly series (VNP28C3)",
+    "portal": "https://landweb.modaps.eosdis.nasa.gov/lake",
+    "catalog": "https://www.earthdata.nasa.gov/data/catalog/lpcloud-vnp28c3-002",
+    "userGuide": "https://viirsland.gsfc.nasa.gov/PDF/VIIRS_GWR_userguide_v3_09212023.pdf",
+    "validation": "https://viirsland.gsfc.nasa.gov/Val/GWR_Val.html",
+    "seriesApi": "https://landweb.modaps.eosdis.nasa.gov/get_sitets_data?site=54&dset=2453%3Aarea&type=LAKE",
+    "retrievedAtUtc": "2026-12-05T01:40:22+00:00",
+    "portalSiteId": 54,
+    "productReservoirId": 4464,
+    "reservoirName": "Assad",
+    "country": "Syria",
+    "variable": "surface area",
+    "unit": "km²"
+  },
+  "coverage": {
+    "startDate": "2012-01-01",
+    "endDate": "2026-08-01",
+    "monthlyRows": 176,
+    "uniqueDates": 176,
+    "duplicateDates": 0,
+    "missingMonthsWithinCoverage": [],
+    "negativeOrFillValues": 0,
+    "qualityNote": "The public plotting series exposes area values but not a per-month contamination/quality field. NASA documentation says the VIIRS area time series applies outlier removal and gap filling; plotted values are retained as published and no additional values are imputed here."
+  },
+  "rainfallSource": {
+    "name": "WFP/HDX CHIRPS v2 + CHIRPS-GEFS seasonal governorate panel supplied in the training pack.",
+    "season": "October–March (18 dekads, complete seasons only)",
+    "mappingNote": "Harvest-year label is an unverified assumption in the supplied dataset; no rainfall data is used to predict governorate production.",
+    "spatialNote": "An unweighted average of the 14 Syrian governorate anomalies is not an Euphrates-catchment precipitation estimate; Raqqa is included only as a local proxy sensitivity check."
+  },
+  "comparisonMethod": {
+    "period": "October of the prior calendar year through March of the source-labeled season year",
+    "seasonYearMapping": "Provisional harvest-year alignment, explicitly unverified in rainfall source metadata.",
+    "lakeMetric": "Arithmetic mean of the six available NASA monthly surface-area values in the matched October–March period.",
+    "rainMetric": "Unweighted arithmetic mean of the 14 governorate rainfall anomalies; a secondary Raqqa-only local proxy is retained.",
+    "missingData": "No local imputation, date averaging, or dropping of partial matched seasons; each displayed season requires all six months and all 14 rainfall records.",
+    "interpretation": "Descriptive co-movement only. Not causal, not a water-volume measure, and not an estimate of reservoir inflow or agricultural water availability."
+  },
+  "association": {
+    "rain14GovMeanVsSeasonMeanArea": {
+      "n": 14,
+      "pearsonR": -0.3493742253266546,
+      "spearmanRho": -0.2967032967032967
+    },
+    "raqqaRainProxyVsSeasonMeanArea": {
+      "n": 14,
+      "pearsonR": -0.36797413355594705,
+      "spearmanRho": -0.2967032967032967
+    },
+    "rain14GovMeanVsChangeInSeasonMeanArea": {
+      "n": 13,
+      "pearsonR": -0.5541324248085947,
+      "spearmanRho": -0.5934065934065934
+    },
+    "raqqaRainProxyVsChangeInSeasonMeanArea": {
+      "n": 13,
+      "pearsonR": -0.5098487680231187,
+      "spearmanRho": -0.44505494505494503
+    },
+    "note": "Correlation coefficients are descriptive only; the matched sample is small and sensitive to proxy, timing, basin coverage, reservoir operations, and the product’s processing."
+  },
+  "monthlySeries": [
+    {
+      "date": "2012-01-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-02-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-03-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-04-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-05-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-06-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-07-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-08-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-09-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-10-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-11-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2012-12-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2013-01-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2013-02-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2013-03-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2013-04-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2013-05-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2013-06-01",
+      "areaKm2": 594.389892578125
+    },
+    {
+      "date": "2013-07-01",
+      "areaKm2": 599.75634765625
+    },
+    {
+      "date": "2013-08-01",
+      "areaKm2": 609.201293945312
+    },
+    {
+      "date": "2013-09-01",
+      "areaKm2": 603.965026855469
+    },
+    {
+      "date": "2013-10-01",
+      "areaKm2": 598.897705078125
+    },
+    {
+      "date": "2013-11-01",
+      "areaKm2": 602.546875
+    },
+    {
+      "date": "2013-12-01",
+      "areaKm2": 602.930725097656
+    },
+    {
+      "date": "2014-01-01",
+      "areaKm2": 603.327331542969
+    },
+    {
+      "date": "2014-02-01",
+      "areaKm2": 603.723937988281
+    },
+    {
+      "date": "2014-03-01",
+      "areaKm2": 604.082214355469
+    },
+    {
+      "date": "2014-04-01",
+      "areaKm2": 604.478820800781
+    },
+    {
+      "date": "2014-05-01",
+      "areaKm2": 592.028625488281
+    },
+    {
+      "date": "2014-06-01",
+      "areaKm2": 547.164978027344
+    },
+    {
+      "date": "2014-07-01",
+      "areaKm2": 546.52099609375
+    },
+    {
+      "date": "2014-08-01",
+      "areaKm2": 554.46337890625
+    },
+    {
+      "date": "2014-09-01",
+      "areaKm2": 567.557556152344
+    },
+    {
+      "date": "2014-10-01",
+      "areaKm2": 549.096862792969
+    },
+    {
+      "date": "2014-11-01",
+      "areaKm2": 556.824584960938
+    },
+    {
+      "date": "2014-12-01",
+      "areaKm2": 537.934631347656
+    },
+    {
+      "date": "2015-01-01",
+      "areaKm2": 575.714538574219
+    },
+    {
+      "date": "2015-02-01",
+      "areaKm2": 589.452697753906
+    },
+    {
+      "date": "2015-03-01",
+      "areaKm2": 575.92919921875
+    },
+    {
+      "date": "2015-04-01",
+      "areaKm2": 563.47900390625
+    },
+    {
+      "date": "2015-05-01",
+      "areaKm2": 578.505126953125
+    },
+    {
+      "date": "2015-06-01",
+      "areaKm2": 567.342895507812
+    },
+    {
+      "date": "2015-07-01",
+      "areaKm2": 592.028625488281
+    },
+    {
+      "date": "2015-08-01",
+      "areaKm2": 592.306701660156
+    },
+    {
+      "date": "2015-09-01",
+      "areaKm2": 592.584838867188
+    },
+    {
+      "date": "2015-10-01",
+      "areaKm2": 592.853942871094
+    },
+    {
+      "date": "2015-11-01",
+      "areaKm2": 593.132019042969
+    },
+    {
+      "date": "2015-12-01",
+      "areaKm2": 593.401184082031
+    },
+    {
+      "date": "2016-01-01",
+      "areaKm2": 593.679260253906
+    },
+    {
+      "date": "2016-02-01",
+      "areaKm2": 593.957336425781
+    },
+    {
+      "date": "2016-03-01",
+      "areaKm2": 594.217529296875
+    },
+    {
+      "date": "2016-04-01",
+      "areaKm2": 594.49560546875
+    },
+    {
+      "date": "2016-05-01",
+      "areaKm2": 594.764709472656
+    },
+    {
+      "date": "2016-06-01",
+      "areaKm2": 595.042846679688
+    },
+    {
+      "date": "2016-07-01",
+      "areaKm2": 595.311950683594
+    },
+    {
+      "date": "2016-08-01",
+      "areaKm2": 595.590026855469
+    },
+    {
+      "date": "2016-09-01",
+      "areaKm2": 595.8681640625
+    },
+    {
+      "date": "2016-10-01",
+      "areaKm2": 596.137268066406
+    },
+    {
+      "date": "2016-11-01",
+      "areaKm2": 596.415344238281
+    },
+    {
+      "date": "2016-12-01",
+      "areaKm2": 596.684509277344
+    },
+    {
+      "date": "2017-01-01",
+      "areaKm2": 596.962585449219
+    },
+    {
+      "date": "2017-02-01",
+      "areaKm2": 597.240661621094
+    },
+    {
+      "date": "2017-03-01",
+      "areaKm2": 597.491882324219
+    },
+    {
+      "date": "2017-04-01",
+      "areaKm2": 597.769958496094
+    },
+    {
+      "date": "2017-05-01",
+      "areaKm2": 598.0390625
+    },
+    {
+      "date": "2017-06-01",
+      "areaKm2": 598.317199707031
+    },
+    {
+      "date": "2017-07-01",
+      "areaKm2": 598.586303710938
+    },
+    {
+      "date": "2017-08-01",
+      "areaKm2": 598.864379882812
+    },
+    {
+      "date": "2017-09-01",
+      "areaKm2": 599.142517089844
+    },
+    {
+      "date": "2017-10-01",
+      "areaKm2": 599.41162109375
+    },
+    {
+      "date": "2017-11-01",
+      "areaKm2": 599.689697265625
+    },
+    {
+      "date": "2017-12-01",
+      "areaKm2": 599.958862304688
+    },
+    {
+      "date": "2018-01-01",
+      "areaKm2": 602.250549316406
+    },
+    {
+      "date": "2018-02-01",
+      "areaKm2": 602.389587402344
+    },
+    {
+      "date": "2018-03-01",
+      "areaKm2": 602.515197753906
+    },
+    {
+      "date": "2018-04-01",
+      "areaKm2": 602.654235839844
+    },
+    {
+      "date": "2018-05-01",
+      "areaKm2": 608.664672851562
+    },
+    {
+      "date": "2018-06-01",
+      "areaKm2": 596.643798828125
+    },
+    {
+      "date": "2018-07-01",
+      "areaKm2": 580.115112304688
+    },
+    {
+      "date": "2018-08-01",
+      "areaKm2": 596.429138183594
+    },
+    {
+      "date": "2018-09-01",
+      "areaKm2": 598.253723144531
+    },
+    {
+      "date": "2018-10-01",
+      "areaKm2": 551.02880859375
+    },
+    {
+      "date": "2018-11-01",
+      "areaKm2": 592.350646972656
+    },
+    {
+      "date": "2018-12-01",
+      "areaKm2": 593.191772460938
+    },
+    {
+      "date": "2019-01-01",
+      "areaKm2": 594.06103515625
+    },
+    {
+      "date": "2019-02-01",
+      "areaKm2": 594.930236816406
+    },
+    {
+      "date": "2019-03-01",
+      "areaKm2": 595.71533203125
+    },
+    {
+      "date": "2019-04-01",
+      "areaKm2": 596.584533691406
+    },
+    {
+      "date": "2019-05-01",
+      "areaKm2": 597.425720214844
+    },
+    {
+      "date": "2019-06-01",
+      "areaKm2": 598.294921875
+    },
+    {
+      "date": "2019-07-01",
+      "areaKm2": 599.136108398438
+    },
+    {
+      "date": "2019-08-01",
+      "areaKm2": 600.00537109375
+    },
+    {
+      "date": "2019-09-01",
+      "areaKm2": 600.874572753906
+    },
+    {
+      "date": "2019-10-01",
+      "areaKm2": 601.715759277344
+    },
+    {
+      "date": "2019-11-01",
+      "areaKm2": 602.5849609375
+    },
+    {
+      "date": "2019-12-01",
+      "areaKm2": 603.426147460938
+    },
+    {
+      "date": "2020-01-01",
+      "areaKm2": 604.295349121094
+    },
+    {
+      "date": "2020-02-01",
+      "areaKm2": 605.164611816406
+    },
+    {
+      "date": "2020-03-01",
+      "areaKm2": 605.977722167969
+    },
+    {
+      "date": "2020-04-01",
+      "areaKm2": 606.846923828125
+    },
+    {
+      "date": "2020-05-01",
+      "areaKm2": 607.688110351562
+    },
+    {
+      "date": "2020-06-01",
+      "areaKm2": 608.557312011719
+    },
+    {
+      "date": "2020-07-01",
+      "areaKm2": 605.146789550781
+    },
+    {
+      "date": "2020-08-01",
+      "areaKm2": 601.622619628906
+    },
+    {
+      "date": "2020-09-01",
+      "areaKm2": 598.098388671875
+    },
+    {
+      "date": "2020-10-01",
+      "areaKm2": 594.687866210938
+    },
+    {
+      "date": "2020-11-01",
+      "areaKm2": 591.163635253906
+    },
+    {
+      "date": "2020-12-01",
+      "areaKm2": 587.753112792969
+    },
+    {
+      "date": "2021-01-01",
+      "areaKm2": 584.228881835938
+    },
+    {
+      "date": "2021-02-01",
+      "areaKm2": 580.704711914062
+    },
+    {
+      "date": "2021-03-01",
+      "areaKm2": 577.521545410156
+    },
+    {
+      "date": "2021-04-01",
+      "areaKm2": 573.997314453125
+    },
+    {
+      "date": "2021-05-01",
+      "areaKm2": 566.806274414062
+    },
+    {
+      "date": "2021-06-01",
+      "areaKm2": 549.955505371094
+    },
+    {
+      "date": "2021-07-01",
+      "areaKm2": 556.180603027344
+    },
+    {
+      "date": "2021-08-01",
+      "areaKm2": 563.156982421875
+    },
+    {
+      "date": "2021-09-01",
+      "areaKm2": 556.824645996094
+    },
+    {
+      "date": "2021-10-01",
+      "areaKm2": 539.544616699219
+    },
+    {
+      "date": "2021-11-01",
+      "areaKm2": 552.74609375
+    },
+    {
+      "date": "2021-12-01",
+      "areaKm2": 574.641296386719
+    },
+    {
+      "date": "2022-01-01",
+      "areaKm2": 603.08349609375
+    },
+    {
+      "date": "2022-02-01",
+      "areaKm2": 604.775329589844
+    },
+    {
+      "date": "2022-03-01",
+      "areaKm2": 606.303466796875
+    },
+    {
+      "date": "2022-04-01",
+      "areaKm2": 606.580322265625
+    },
+    {
+      "date": "2022-05-01",
+      "areaKm2": 606.848205566406
+    },
+    {
+      "date": "2022-06-01",
+      "areaKm2": 607.125122070312
+    },
+    {
+      "date": "2022-07-01",
+      "areaKm2": 598.361083984375
+    },
+    {
+      "date": "2022-08-01",
+      "areaKm2": 574.426574707031
+    },
+    {
+      "date": "2022-09-01",
+      "areaKm2": 561.976379394531
+    },
+    {
+      "date": "2022-10-01",
+      "areaKm2": 552.853393554688
+    },
+    {
+      "date": "2022-11-01",
+      "areaKm2": 576.680541992188
+    },
+    {
+      "date": "2022-12-01",
+      "areaKm2": 583.120300292969
+    },
+    {
+      "date": "2023-01-01",
+      "areaKm2": 594.497192382812
+    },
+    {
+      "date": "2023-02-01",
+      "areaKm2": 600.972717285156
+    },
+    {
+      "date": "2023-03-01",
+      "areaKm2": 584.515563964844
+    },
+    {
+      "date": "2023-04-01",
+      "areaKm2": 566.698913574219
+    },
+    {
+      "date": "2023-05-01",
+      "areaKm2": 575.499938964844
+    },
+    {
+      "date": "2023-06-01",
+      "areaKm2": 555.894409179688
+    },
+    {
+      "date": "2023-07-01",
+      "areaKm2": 540.939880371094
+    },
+    {
+      "date": "2023-08-01",
+      "areaKm2": 539.365661621094
+    },
+    {
+      "date": "2023-09-01",
+      "areaKm2": 541.870056152344
+    },
+    {
+      "date": "2023-10-01",
+      "areaKm2": 539.222595214844
+    },
+    {
+      "date": "2023-11-01",
+      "areaKm2": 565.697143554688
+    },
+    {
+      "date": "2023-12-01",
+      "areaKm2": 579.220642089844
+    },
+    {
+      "date": "2024-01-01",
+      "areaKm2": 579.53515625
+    },
+    {
+      "date": "2024-02-01",
+      "areaKm2": 579.849609375
+    },
+    {
+      "date": "2024-03-01",
+      "areaKm2": 580.143798828125
+    },
+    {
+      "date": "2024-04-01",
+      "areaKm2": 580.458251953125
+    },
+    {
+      "date": "2024-05-01",
+      "areaKm2": 580.762573242188
+    },
+    {
+      "date": "2024-06-01",
+      "areaKm2": 581.077087402344
+    },
+    {
+      "date": "2024-07-01",
+      "areaKm2": 581.381408691406
+    },
+    {
+      "date": "2024-08-01",
+      "areaKm2": 581.695861816406
+    },
+    {
+      "date": "2024-09-01",
+      "areaKm2": 582.010375976562
+    },
+    {
+      "date": "2024-10-01",
+      "areaKm2": 582.314697265625
+    },
+    {
+      "date": "2024-11-01",
+      "areaKm2": 582.629150390625
+    },
+    {
+      "date": "2024-12-01",
+      "areaKm2": 582.933471679688
+    },
+    {
+      "date": "2025-01-01",
+      "areaKm2": 583.247985839844
+    },
+    {
+      "date": "2025-02-01",
+      "areaKm2": 583.562438964844
+    },
+    {
+      "date": "2025-03-01",
+      "areaKm2": 583.846496582031
+    },
+    {
+      "date": "2025-04-01",
+      "areaKm2": 552.960754394531
+    },
+    {
+      "date": "2025-05-01",
+      "areaKm2": 551.601257324219
+    },
+    {
+      "date": "2025-06-01",
+      "areaKm2": 530.994018554688
+    },
+    {
+      "date": "2025-07-01",
+      "areaKm2": 517.470520019531
+    },
+    {
+      "date": "2025-08-01",
+      "areaKm2": 518.114501953125
+    },
+    {
+      "date": "2025-09-01",
+      "areaKm2": 517.899841308594
+    },
+    {
+      "date": "2025-10-01",
+      "areaKm2": 509.027252197266
+    },
+    {
+      "date": "2025-11-01",
+      "areaKm2": 526.12841796875
+    },
+    {
+      "date": "2025-12-01",
+      "areaKm2": 541.369140625
+    },
+    {
+      "date": "2026-01-01",
+      "areaKm2": 548.023620605469
+    },
+    {
+      "date": "2026-02-01",
+      "areaKm2": 560.903137207031
+    },
+    {
+      "date": "2026-03-01",
+      "areaKm2": 590.0966796875
+    },
+    {
+      "date": "2026-04-01",
+      "areaKm2": 590.0966796875
+    },
+    {
+      "date": "2026-05-01",
+      "areaKm2": 590.0966796875
+    },
+    {
+      "date": "2026-06-01",
+      "areaKm2": 590.0966796875
+    },
+    {
+      "date": "2026-07-01",
+      "areaKm2": 590.0966796875
+    },
+    {
+      "date": "2026-08-01",
+      "areaKm2": 590.0966796875
+    }
+  ],
+  "comparisonRows": [
+    {
+      "seasonYearLabel": 2013,
+      "rainAnomalyPctMean14Governates": 25.92581779636104,
+      "raqqaRainAnomalyPct": 43.57594218431317,
+      "lakeAreaMonths": [
+        "2012-10-01",
+        "2012-11-01",
+        "2012-12-01",
+        "2013-01-01",
+        "2013-02-01",
+        "2013-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 594.389892578125,
+      "lakeAreaAnomalyKm2": 9.304448808942425,
+      "lakeSeasonAreaChangeFromPriorKm2": null
+    },
+    {
+      "seasonYearLabel": 2014,
+      "rainAnomalyPctMean14Governates": -17.425023921300507,
+      "raqqaRainAnomalyPct": -5.914797888342978,
+      "lakeAreaMonths": [
+        "2013-10-01",
+        "2013-11-01",
+        "2013-12-01",
+        "2014-01-01",
+        "2014-02-01",
+        "2014-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 602.5847981770834,
+      "lakeAreaAnomalyKm2": 17.499354407900796,
+      "lakeSeasonAreaChangeFromPriorKm2": 8.194905598958371
+    },
+    {
+      "seasonYearLabel": 2015,
+      "rainAnomalyPctMean14Governates": 6.403752051191692,
+      "raqqaRainAnomalyPct": 13.981966573759689,
+      "lakeAreaMonths": [
+        "2014-10-01",
+        "2014-11-01",
+        "2014-12-01",
+        "2015-01-01",
+        "2015-02-01",
+        "2015-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 564.1587524414064,
+      "lakeAreaAnomalyKm2": -20.92669132777621,
+      "lakeSeasonAreaChangeFromPriorKm2": -38.42604573567701
+    },
+    {
+      "seasonYearLabel": 2016,
+      "rainAnomalyPctMean14Governates": -11.553933068104891,
+      "raqqaRainAnomalyPct": -2.65368762179089,
+      "lakeAreaMonths": [
+        "2015-10-01",
+        "2015-11-01",
+        "2015-12-01",
+        "2016-01-01",
+        "2016-02-01",
+        "2016-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 593.5402119954426,
+      "lakeAreaAnomalyKm2": 8.454768226260057,
+      "lakeSeasonAreaChangeFromPriorKm2": 29.38145955403627
+    },
+    {
+      "seasonYearLabel": 2017,
+      "rainAnomalyPctMean14Governates": -16.839831282352254,
+      "raqqaRainAnomalyPct": -18.29184095315125,
+      "lakeAreaMonths": [
+        "2016-10-01",
+        "2016-11-01",
+        "2016-12-01",
+        "2017-01-01",
+        "2017-02-01",
+        "2017-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 596.8220418294271,
+      "lakeAreaAnomalyKm2": 11.736598060244546,
+      "lakeSeasonAreaChangeFromPriorKm2": 3.2818298339844887
+    },
+    {
+      "seasonYearLabel": 2018,
+      "rainAnomalyPctMean14Governates": 2.9446237089040412,
+      "raqqaRainAnomalyPct": -3.3702904300273167,
+      "lakeAreaMonths": [
+        "2017-10-01",
+        "2017-11-01",
+        "2017-12-01",
+        "2018-01-01",
+        "2018-02-01",
+        "2018-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 601.0359191894531,
+      "lakeAreaAnomalyKm2": 15.95047542027055,
+      "lakeSeasonAreaChangeFromPriorKm2": 4.213877360026004
+    },
+    {
+      "seasonYearLabel": 2019,
+      "rainAnomalyPctMean14Governates": 50.544662382393824,
+      "raqqaRainAnomalyPct": 64.59528520597347,
+      "lakeAreaMonths": [
+        "2018-10-01",
+        "2018-11-01",
+        "2018-12-01",
+        "2019-01-01",
+        "2019-02-01",
+        "2019-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 586.879638671875,
+      "lakeAreaAnomalyKm2": 1.7941949026924249,
+      "lakeSeasonAreaChangeFromPriorKm2": -14.156280517578125
+    },
+    {
+      "seasonYearLabel": 2020,
+      "rainAnomalyPctMean14Governates": 6.109155067036732,
+      "raqqaRainAnomalyPct": 12.587716134830337,
+      "lakeAreaMonths": [
+        "2019-10-01",
+        "2019-11-01",
+        "2019-12-01",
+        "2020-01-01",
+        "2020-02-01",
+        "2020-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 603.8607584635419,
+      "lakeAreaAnomalyKm2": 18.77531469435928,
+      "lakeSeasonAreaChangeFromPriorKm2": 16.981119791666856
+    },
+    {
+      "seasonYearLabel": 2021,
+      "rainAnomalyPctMean14Governates": -9.899446390448723,
+      "raqqaRainAnomalyPct": -15.49718838197668,
+      "lakeAreaMonths": [
+        "2020-10-01",
+        "2020-11-01",
+        "2020-12-01",
+        "2021-01-01",
+        "2021-02-01",
+        "2021-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 586.0099589029949,
+      "lakeAreaAnomalyKm2": 0.9245151338122923,
+      "lakeSeasonAreaChangeFromPriorKm2": -17.85079956054699
+    },
+    {
+      "seasonYearLabel": 2022,
+      "rainAnomalyPctMean14Governates": -0.7547584799027774,
+      "raqqaRainAnomalyPct": -3.730131313139387,
+      "lakeAreaMonths": [
+        "2021-10-01",
+        "2021-11-01",
+        "2021-12-01",
+        "2022-01-01",
+        "2022-02-01",
+        "2022-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 580.1823832194011,
+      "lakeAreaAnomalyKm2": -4.903060549781458,
+      "lakeSeasonAreaChangeFromPriorKm2": -5.82757568359375
+    },
+    {
+      "seasonYearLabel": 2023,
+      "rainAnomalyPctMean14Governates": -12.328409278642143,
+      "raqqaRainAnomalyPct": 2.314352219924078,
+      "lakeAreaMonths": [
+        "2022-10-01",
+        "2022-11-01",
+        "2022-12-01",
+        "2023-01-01",
+        "2023-02-01",
+        "2023-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 582.1066182454429,
+      "lakeAreaAnomalyKm2": -2.978825523739715,
+      "lakeSeasonAreaChangeFromPriorKm2": 1.9242350260417425
+    },
+    {
+      "seasonYearLabel": 2024,
+      "rainAnomalyPctMean14Governates": 14.389242793612093,
+      "raqqaRainAnomalyPct": 16.888361960444037,
+      "lakeAreaMonths": [
+        "2023-10-01",
+        "2023-11-01",
+        "2023-12-01",
+        "2024-01-01",
+        "2024-02-01",
+        "2024-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 570.6114908854169,
+      "lakeAreaAnomalyKm2": -14.473952883765719,
+      "lakeSeasonAreaChangeFromPriorKm2": -11.495127360026004
+    },
+    {
+      "seasonYearLabel": 2025,
+      "rainAnomalyPctMean14Governates": -27.741102364180907,
+      "raqqaRainAnomalyPct": -22.51969606442765,
+      "lakeAreaMonths": [
+        "2024-10-01",
+        "2024-11-01",
+        "2024-12-01",
+        "2025-01-01",
+        "2025-02-01",
+        "2025-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 583.0890401204429,
+      "lakeAreaAnomalyKm2": -1.9964036487397152,
+      "lakeSeasonAreaChangeFromPriorKm2": 12.477549235026004
+    },
+    {
+      "seasonYearLabel": 2026,
+      "rainAnomalyPctMean14Governates": 31.71099777955224,
+      "raqqaRainAnomalyPct": 48.96123428531161,
+      "lakeAreaMonths": [
+        "2025-10-01",
+        "2025-11-01",
+        "2025-12-01",
+        "2026-01-01",
+        "2026-02-01",
+        "2026-03-01"
+      ],
+      "lakeSeasonMeanAreaKm2": 545.9247080485027,
+      "lakeAreaAnomalyKm2": -39.160735720679895,
+      "lakeSeasonAreaChangeFromPriorKm2": -37.16433207194018
+    }
+  ]
+}

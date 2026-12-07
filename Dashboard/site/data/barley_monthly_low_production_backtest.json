@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "syria_barley_monthly_low_production_approved_aggregates",
+  "crop": "barley",
+  "geography": "Syrian Arab Republic",
+  "dataStatus": "historical_aggregate_backtest",
+  "futureForecastIncluded": false,
+  "model": {
+    "id": "monthly_asi_ridge_rule_based_overlay",
+    "label": "Rule-based classification over existing monthly ASI + Ridge walk-forward forecasts"
+  },
+  "classificationRule": {
+    "thresholdRatio": 0.9,
+    "comparison": "strictly_below",
+    "reference": "median of the preceding 10 observed annual production values",
+    "lowClass": "forecast production below 90% of the preceding 10-year median"
+  },
+  "evaluation": {
+    "startYear": 2002,
+    "endYear": 2024,
+    "nYears": 23,
+    "resultLevel": "approved monthly aggregate counts only",
+    "perYearRowsIncluded": false
+  },
+  "caveats": {
+    "en": "Historical aggregate backtest only, not a current or future forecast or alert. The approved overall counts, low-production detections, and false alarms are shown; no year-by-year monthly labels are included because the original monthly forecast records were not present in the available dashboard files. Numeric production forecast performance is separate.",
+    "ar": "اختبار رجعي تاريخي إجمالي فقط، وليس توقعاً أو إنذاراً حالياً أو مستقبلياً. تُعرض الأعداد الإجمالية المعتمدة للصحة ورصد سنوات الانخفاض والإنذارات الكاذبة؛ ولا تُعرض تصنيفات سنة بسنة لأن سجلات التنبؤات الشهرية الأصلية لم تكن ضمن ملفات اللوحة المتاحة. أداء توقع الإنتاج الرقمي مقياس منفصل."
+  },
+  "source": {
+    "approvedAggregateMetrics": "Monthly aggregate values supplied and approved by the user: February 13/23 correct, 5/10 low years detected, 5 false alarms; March 17/23, 5/10, 1 false alarm; April 18/23, 7/10, 2 false alarms.",
+    "monthlyForecastRecords": "The original month-by-year ASI + Ridge numeric walk-forward records were not found in the available dashboard files or project archives during this task; no per-year labels are generated or inferred here.",
+    "classificationRule": "Rule-based overlay, using the preceding-10-year production-median threshold as specified for the approved classification."
+  },
+  "months": [
+    {
+      "id": "february",
+      "label": { "ar": "شباط", "en": "February" },
+      "metrics": { "nYears": 23, "correctCount": 13, "accuracyPct": 56.52173913043478, "actualLowCount": 10, "truePositiveLow": 5, "lowRecallPct": 50, "falseAlarms": 5 }
+    },
+    {
+      "id": "march",
+      "label": { "ar": "آذار", "en": "March" },
+      "metrics": { "nYears": 23, "correctCount": 17, "accuracyPct": 73.91304347826086, "actualLowCount": 10, "truePositiveLow": 5, "lowRecallPct": 50, "falseAlarms": 1 }
+    },
+    {
+      "id": "april",
+      "label": { "ar": "نيسان", "en": "April" },
+      "metrics": { "nYears": 23, "correctCount": 18, "accuracyPct": 78.26086956521739, "actualLowCount": 10, "truePositiveLow": 7, "lowRecallPct": 70, "falseAlarms": 2 }
+    }
+  ]
+}
