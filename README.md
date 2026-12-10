@@ -23,7 +23,12 @@ The barley ASI + Ridge model was back-tested on historical data from 2002 to 202
 
 The barley model performed below expectations because actual production is affected by more than weather. In recent years, some farmers harvested only part of their crop because barley prices were low or fuel was unavailable. We adopted two complementary approaches:
 
-1. Low-production classification: A classification analysis uses ASI indicators to identify seasons associated with low barley production. It was tested retrospectively for February through April. This is a historical analysis, not a definite crop forecast.
+1. Low-production classification: A season is classified as low when estimated production is below 90% of the median production in the previous 10 years. We tested this classification retrospectively for February, March, and April across 23 seasons (2002–2024).
+
+- February: 13 of 23 classifications were correct; 5 of 10 low-production seasons were detected, with 5 false alarms.
+- March: 17 of 23 were correct; 5 of 10 low-production seasons were detected, with 1 false alarm.
+- April: 18 of 23 were correct; 7 of 10 low-production seasons were detected, with 2 false alarms.
+
 2. Telegram harvest-reporting bot: Farmers can voluntarily report the crop, season, governorate and area, planted area, expected harvest percentage, and challenges. They can later add the area actually harvested or view their reports. These reports provide information from the field, but they are not national statistics.
 
 ### Seasonal monitoring
