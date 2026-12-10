@@ -8,6 +8,7 @@ Syria Drought & Grain is a bilingual dashboard that helps agricultural planners 
 
 - Website: https://syria-drought-grain-akrameldebs-dev.apps.rm3.7wse.p1.openshiftapps.com/
 - Telegram bot: https://t.me/SyriaDroughtBot (@SyriaDroughtBot)
+- Video walkthrough: https://youtu.be/a2ZhFH4eQ30
 
 Website availability: This preview link may stop working after a few days because the hosting service is available for a limited time. When you open the website, make sure the connection-status dot is green; the website’s full features work when it is green.
 
@@ -46,3 +47,8 @@ This section tracks changes in the lake’s surface area using satellite data an
 ## Data sources and limitations
 
 Data sources include NASA POWER for historical weather, FAO GIEWS/ASIS for vegetation-stress indicators, FAOSTAT for crop-production records, and Open-Meteo for short-range weather forecasts. Coverage and geographic definitions vary between sources, and some seasonal stages are approximate.
+
+## Run the website locally
+
+To run the website locally, open the folder containing server.mjs in VS Code. Open Terminal → New Terminal, run node server.mjs, and leave the terminal running. When it says the website is listening on port 8080, open http://localhost:8080 in your browser.
+
